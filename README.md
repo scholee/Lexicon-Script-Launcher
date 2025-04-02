@@ -2,6 +2,8 @@
 
 A simple GUI tool for automating Lexicon database backup and export.
 
+MAC OS!
+
 ## Features
 - Run backup and export scripts.
 - Customizable configuration (`config.json`).
